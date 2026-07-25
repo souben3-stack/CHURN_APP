@@ -1,10 +1,6 @@
-# 📞 Telecom Churn Intelligence Platform
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://churnapp-clohhlrh9yqntg3nqwnkv4.streamlit.app/](https://souben3-stack-churn-app-app-ihara5.streamlit.app/))
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://churnapp-clohhlrh9yqntg3nqwnkv4.streamlit.app](https://souben3-stack-churn-app-app-ihara5.streamlit.app/)
-
-**[🚀 Launch Live Demo App]([souben3-stack-churn-app-app-ihara5](https://souben3-stack-churn-app-app-ihara5.streamlit.app/)**
-
-An interactive Machine Learning dashboard built with **Streamlit**, **Scikit-Learn**, **SHAP**, and **Plotly** to analyze customer retention, perform EDA, and generate explainable churn predictions.
+**[🚀 Launch Live Demo App](https://souben3-stack-churn-app-app-ihara5.streamlit.app/)**
 
 
 
